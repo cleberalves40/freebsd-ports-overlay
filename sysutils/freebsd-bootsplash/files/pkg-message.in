@@ -1,0 +1,19 @@
+[
+{ type: install
+  message: <<EOM
+freebsd-bootsplash is installed DISABLED (bootsplash_enable=NO).
+
+To enable after reading the Test Plan (BE anchor, DRM without boot_mute):
+
+  sysrc -f /usr/local/etc/rc.conf.d/bootsplash \
+    bootsplash_enable=YES \
+    bootsplash_backend=drm \
+    bootsplash_theme=freebsd-orb-mvp \
+    bootsplash_rc_progress=YES \
+    bootsplash_fake_progress=NO
+
+Theme artwork uses the base image at /boot/images/freebsd-logo-rev.png.
+DejaVuSans is required for on-screen MSG (pulled in as a run depend).
+EOM
+}
+]

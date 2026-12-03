@@ -1,0 +1,8 @@
+Lightweight userspace bootsplash for FreeBSD UEFI hosts: FIFO protocol,
+vt text fallback, SDL2 KMSDRM theme (FreeBSD orb), on-screen MSG, fade
+handoff before the display manager, and reversible rc.d milestones.
+
+The package installs with bootsplash_enable=NO. Enable only after reading
+the project Test Plan (BE anchor, no boot_mute for DRM tests).
+
+WWW: https://github.com/cleberalves40/freebsd-bootsplash

@@ -10,14 +10,16 @@ deste repositório.
 |---|---|---|
 | [`www/thinker`](www/thinker) | 0.41.2 | [Thinker](https://github.com/patrickbrandao/thinker): gateway de LLM para agentes de IA (MIT) |
 | [`www/artex`](www/artex) | 0.6.0 | [ARTEX](https://github.com/BaaRai/ARTEX): plataforma de pentest multiagente com LLM (AGPL-3.0) |
+| [`sysutils/freebsd-bootsplash`](sysutils/freebsd-bootsplash) | 0.8.0 | [freebsd-bootsplash](https://github.com/cleberalves40/freebsd-bootsplash): agente de bootsplash userspace (BSD-2-Clause) |
 
 ```sh
 git clone https://github.com/cleberalves40/freebsd-ports-overlay.git
 poudriere ports -c -p overlay -m null -M "$PWD/freebsd-ports-overlay"
-poudriere bulk -j <jail> -p default -O overlay www/thinker www/artex
+poudriere bulk -j <jail> -p default -O overlay www/thinker www/artex sysutils/freebsd-bootsplash
 # ou, sem poudriere:
 make -C freebsd-ports-overlay/www/thinker install clean
 make -C freebsd-ports-overlay/www/artex install clean
+make -C freebsd-ports-overlay/sysutils/freebsd-bootsplash install clean
 ```
 
 Os ports deste repositório usam a licença BSD-2-Clause (como a árvore oficial). Cada
