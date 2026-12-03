@@ -1,6 +1,6 @@
 PORTNAME=	freebsd-bootsplash
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.8.0
+DISTVERSION=	0.8.2
 CATEGORIES=	sysutils
 
 MAINTAINER=	cleber@bsd.com.br
@@ -19,7 +19,7 @@ USES=		localbase:ldflags
 USE_GITHUB=	yes
 GH_ACCOUNT=	cleberalves40
 
-# GitHub archive for tag v0.8.0 unpacks as freebsd-bootsplash-0.8.0/
+# GitHub archive for tag v0.8.2 unpacks as freebsd-bootsplash-0.8.2/
 WRKSRC=		${WRKDIR}/${PORTNAME}-${DISTVERSION}
 
 SUB_FILES=	pkg-message

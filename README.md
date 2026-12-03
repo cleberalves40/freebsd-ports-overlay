@@ -10,7 +10,7 @@ deste repositório.
 |---|---|---|
 | [`www/thinker`](www/thinker) | 0.41.2 | [Thinker](https://github.com/patrickbrandao/thinker): gateway de LLM para agentes de IA (MIT) |
 | [`www/artex`](www/artex) | 0.6.0 | [ARTEX](https://github.com/BaaRai/ARTEX): plataforma de pentest multiagente com LLM (AGPL-3.0) |
-| [`sysutils/freebsd-bootsplash`](sysutils/freebsd-bootsplash) | 0.8.0 | [freebsd-bootsplash](https://github.com/cleberalves40/freebsd-bootsplash): agente de bootsplash userspace (BSD-2-Clause) |
+| [`sysutils/freebsd-bootsplash`](sysutils/freebsd-bootsplash) | 0.8.2 | [freebsd-bootsplash](https://github.com/cleberalves40/freebsd-bootsplash): agente de bootsplash userspace (BSD-2-Clause) |
 
 ```sh
 git clone https://github.com/cleberalves40/freebsd-ports-overlay.git
