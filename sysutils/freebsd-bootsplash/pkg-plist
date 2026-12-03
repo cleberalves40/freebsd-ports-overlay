@@ -7,9 +7,11 @@ etc/rc.d/bootsplash_m_done
 etc/rc.d/bootsplash_m_fs
 etc/rc.d/bootsplash_m_net
 etc/rc.d/bootsplash_m_seatd
+etc/rc.d/bootsplash_shutdown
 libexec/freebsd-bootsplash/bootsplash-emit.sh
 libexec/freebsd-bootsplash/bootsplash-quit.sh
 libexec/freebsd-bootsplash/bootsplash-rc-watchdog.sh
+libexec/freebsd-bootsplash/bootsplash-shutdown.sh
 libexec/freebsd-bootsplash/bootsplashd
 libexec/freebsd-bootsplash/bootsplashd-drm
 libexec/freebsd-bootsplash/bootsplashd-vt
